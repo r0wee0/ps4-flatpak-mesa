@@ -42,3 +42,4 @@ tar -xzf mesa-ps4-flatpak.tar.gz -C "$RT"
 flatpak --user install ./repo org.freedesktop.Platform.GL.ps4//25.08
 flatpak override --user --env=FLATPAK_GL_DRIVERS=ps4 org.vinegarhq.Sober
 ```
+rebuild
