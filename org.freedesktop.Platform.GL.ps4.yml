@@ -59,6 +59,8 @@ modules:
     sources:
       - type: git
         url: https://gitlab.freedesktop.org/mesa/mesa.git
-        tag: mesa-25.3.5
+        tag: mesa-26.2.5
       - type: patch
         path: ps4-mesa.patch
+      - type: patch
+        path: ps4-no-flat.patch
